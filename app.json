@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Thesis",
+    "slug": "thesis",
+    "scheme": "thesis",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F7F7F5",
+    "ios": {
+      "bundleIdentifier": "com.yourname.thesis",
+      "supportsTablet": false,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.yourname.thesis"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-status-bar"
+    ]
+  }
+}

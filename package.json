@@ -1,0 +1,43 @@
+{
+  "name": "thesis-app",
+  "version": "0.1.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "setup": "npm install expo@latest && npx expo install expo-router react-native-safe-area-context react-native-screens expo-linking expo-constants expo-status-bar expo-font @expo-google-fonts/inter @react-native-async-storage/async-storage @react-native-community/slider react-native-web react-dom @expo/metro-runtime @expo/vector-icons && npx expo install -- --save-dev typescript @types/react",
+    "start": "expo start",
+    "ios": "expo start --ios",
+    "android": "expo start --android",
+    "web": "expo start --web",
+    "test": "node --experimental-strip-types --no-warnings --test tests/logic.test.ts tests/stats.test.ts tests/prices.test.ts",
+    "audit:design": "node scripts/audit.mjs",
+    "typecheck": "tsc --noEmit",
+    "check": "npm test && npm run audit:design && npm run typecheck",
+    "package:web": "bash scripts/package-web.sh"
+  },
+  "dependencies": {
+    "@expo-google-fonts/inter": "^0.4.2",
+    "@expo/metro-runtime": "~58.0.19",
+    "@expo/vector-icons": "^15.0.2",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-native-community/slider": "5.2.1",
+    "expo": "^58.1.2",
+    "expo-constants": "~58.0.16",
+    "expo-font": "~58.0.12",
+    "expo-haptics": "~58.0.8",
+    "expo-linking": "~58.0.17",
+    "expo-router": "~58.0.35",
+    "expo-status-bar": "~58.0.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.31.0",
+    "react-native-web": "~0.21.4"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "typescript": "^7.0.2"
+  }
+}
